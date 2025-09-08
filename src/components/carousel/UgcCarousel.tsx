@@ -65,7 +65,7 @@ export default function UgcCarousel() {
             <div key={item.id} className="w-full flex-shrink-0">
               <div className="flex flex-col md:flex-row items-center gap-6 p-6 bg-gradient-to-br from-gray-50 to-white">
                 <div className="w-full md:w-1/3">
-                  <div className="aspect-3-4 max-w-sm mx-auto overflow-hidden rounded-xl shadow-lg bg-gray-100">
+                  <div className="aspect-[3/4] max-w-sm mx-auto overflow-hidden rounded-xl shadow-lg bg-gray-100">
                     <motion.img
                       src={item.image}
                       alt={`Cliente ${item.author}`}

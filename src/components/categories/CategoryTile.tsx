@@ -19,7 +19,7 @@ export default function CategoryTile({ title, image, anchor = "#", delay = 0 }: 
       viewport={{ once: true }}
       transition={{ duration: 0.3, delay }}
     >
-      <div className="aspect-4-3 overflow-hidden bg-gray-100">
+      <div className="aspect-[4/3] overflow-hidden bg-gray-100">
         <img 
           src={image} 
           alt={`Categoría ${title}`} 

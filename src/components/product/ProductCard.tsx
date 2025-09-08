@@ -43,7 +43,7 @@ export default function ProductCard({ name, price, image, badge, delay = 0 }: Pr
             {badge}
           </motion.span>
         )}
-        <div className="aspect-3-4 overflow-hidden">
+        <div className="aspect-[3/4] overflow-hidden">
           <img 
             src={image} 
             alt={name} 

@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -19,9 +19,9 @@ export default {
       },
       aspectRatio: {
         'square': '1 / 1',
-        '4-3': '4 / 3',
-        '3-4': '3 / 4',
-        '16-9': '16 / 9',
+        '4/3': '4 / 3',
+        '3/4': '3 / 4',
+        '16/9': '16 / 9',
       },
       animation: {
         'fade-in': 'fadeIn 0.3s ease-in-out',

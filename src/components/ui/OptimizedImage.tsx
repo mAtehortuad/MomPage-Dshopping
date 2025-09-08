@@ -27,9 +27,9 @@ export function OptimizedImage({
 
   const aspectClasses = {
     'square': 'aspect-square',
-    '4-3': 'aspect-4-3',
-    '3-4': 'aspect-3-4',
-    '16-9': 'aspect-16-9',
+    '4-3': 'aspect-[4/3]',
+    '3-4': 'aspect-[3/4]',
+    '16-9': 'aspect-[16/9]',
   };
 
   const handleLoad = () => {
